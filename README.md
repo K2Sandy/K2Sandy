@@ -20,13 +20,17 @@ Welcome to my corner of GitHub! I am a passionate developer who loves bridging i
 
 ---
 ## 📂 Featured Projects
+* **[KawalTumbuh](https://github.com/K2Sandy/KawalTumbuh)**: An offline Android app built with Kotlin for child growth tracking, affordable MPASI recipes, pregnancy nutrition guidance, and immunization reminders.
+* **[PulmoTriage](https://github.com/K2Sandy/PulmoTriage)**: An offline AI-assisted tuberculosis triage system that analyzes chest X-rays, visualizes heatmaps, and supports doctor-reviewed decisions in Puskesmas.
 * **[GlucoScan](https://github.com/K2Sandy/GlucoScan-Android-App)**: An Android app built with Kotlin, using ML Kit OCR to help diabetics patients extract nutrition data from food labels.
-* **[Smart Wind Detector](https://github.com/K2Sandy/WindDetector  )**: An IoT-based early warning system integrating hardware sensors with a software backend.
+* **[WindSense](https://github.com/K2Sandy/WindSense)**: An IoT-based early warning system integrating hardware sensors with a software backend.
 * **[MindGuard](https://github.com/K2Sandy/MindGuard_Extension)**: A browser extension designed for digital safety and content filtering.
-* **[Escape Disaster](https://github.com/K2Sandy/EscapeDisasterGame_Scratch)**: A mobile-based educational game using the TurboWarp engine to teach early disaster self-rescue procedures.
+* **[Escape Disaster](https://github.com/K2Sandy/EscapeDisasterGame)**: A mobile-based educational game using the TurboWarp engine to teach early disaster self-rescue procedures.
 
 ---
 ## 🏆 Highlighted Achievements
+* 🥇 **Gold Medal** — World Youth Invention and Innovation Award (WYIIA) 2026 for developing KawalTumbuh.
+* 🥉 **3rd Place** — INFEST XII Hackathon 2026 for developing PulmoTriage.
 * 🏅 **Finalist** — 2026 UGM Public Health Hackathon for developing MindGuard
 * 🥈 **2nd Place** — National Scientific Paper Competition by IYSA for developing GlucoScan.
 * 🥇 **Gold Medal** — International Indonesia Inventors Day 2025 for building an Arduino-based wind monitoring system.
